@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+h1 {
+    color: rgb(255, 119, 0);
+    font-size: 52px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.text_resultat {
+    color: rgb(174, 0, 255);
+    font-size: 64px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: -40px;
+    padding-left: 80px;
+    padding-right: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    top: 160px;
+    background-color: red;
+    border-radius: 50px;
+    width: 25%;
+}
+
+.tit {
+    color: rgb(174, 255, 0);
+    font-size: 44px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: -4px;
+    margin-bottom: -4px;
+}
+
+.grid_accions {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.accio {
+    width: 180px;
+    border: 2px solid green;
+    border-radius: 25px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 33%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: red;
+    border-radius: 50px;
+    position: absolute;
+    top: 160px;
+    left: 536px;
+}
+
+.accio_triada_img, .accio_triada_cpu {
+    width: 400px;
+    padding-top: 12px;
+    padding-bottom: 32px;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: -40px;
+    padding-left: 40px;
+    padding-right: 80px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    top: 160px;
+    background-color: blue;
+    border-radius: 50px;
+    width: 25%;
+}

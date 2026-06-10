@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Exercici08-2</title>
+</head>
+<body onload="inicialitzar()">
+    <h1>PEDRA PAPER TISORES DRAGÓ SPOCK</h1>
+   
+    <h1 id="text_empatar" class="text_resultat">EMPAT</h1>
+    <h1 id="text_tisores_paper" class="text_resultat">TISORES TALLEN PAPER</h1>
+    <h1 id="text_tisores_drago" class="text_resultat">TISORES DECAPITEN DRAGÓ</h1>
+    <h1 id="text_paper_pedra" class="text_resultat">PAPER EMBOLICA PEDRA</h1>
+    <h1 id="text_paper_spock" class="text_resultat">PAPER DESAUTORITZA SPOCK</h1>
+    <h1 id="text_pedra_drago" class="text_resultat">PEDRA AXAFA DRAGÓ</h1>
+    <h1 id="text_pedra_tisores" class="text_resultat">I COM SEMPRE PEDRA TRENCA TISORES</h1>
+    <h1 id="text_drago_spock" class="text_resultat">DRAGÓ ENVERINA A SPOCK</h1>
+    <h1 id="text_drago_paper" class="text_resultat">DRAGÓ MENJA PAPER</h1>
+    <h1 id="text_spock_tisores" class="text_resultat">SPOCK TRENCA TISORES</h1>
+    <h1 id="text_spock_pedra" class="text_resultat">SPOCK VAPORITZA PEDRA</h1>
+
+    <div class="left">
+        <h2 class="tit">ACCIÓ</h2>
+        <div class="grid_accions">
+            <img src="IMG/pedra.jpg" alt="" id="pedra_accio" class="accio" onclick="pedra()">
+            <img src="IMG/paper.jpg" alt="" id="paper_accio" class="accio" onclick="paper()">
+            <img src="IMG/tisores.jpg" alt="" id="tisores_accio" class="accio" onclick="tisores()">
+            <img src="IMG/drago.jpg" alt="" id="drago_accio" class="accio" onclick="drago()">
+            <img src="IMG/spock.jpg" alt="" id="spock_accio" class="accio" onclick="spock()">
+        </div>
+    </div>
+    <div class="center">
+        <h2 class="tit">LA TEVA ACCIÓ</h2>
+        <h2 id="text_punts_input" class="tit">PUNTS:</h2>
+        <img src="" alt="" id="accio_triada_img" class="accio_triada_img">
+    </div>
+    <div class="right">
+        <h2 class="tit">ACCIÓ DE LA CPU</h2>
+        <h2 id="text_punts_cpu" class="tit"></h2>
+        <img src="" alt="" id="accio_cpu_img" class="accio_triada_cpu">
+    </div>
+    <script src="JS/ex08-2.js"></script>
+</body>
+</html>
